@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "28.C": "cpp",
+        "ctype.h": "c",
+        "41.C": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
